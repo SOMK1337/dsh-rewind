@@ -1,0 +1,72 @@
+{
+  "name": "dsh-rewind",
+  "version": "1.0.0",
+  "description": "Antigravity-style message rewind and workspace file rollback/redo plugin for DeepSeek Harness",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "rewind",
+    "undo",
+    "rollback",
+    "ai-coding"
+  ],
+  "author": "SOMK1337",
+  "license": "MIT",
+  "homepage": "https://github.com/SOMK1337/dsh-rewind#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SOMK1337/dsh-rewind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SOMK1337/dsh-rewind/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "scripts": {
+    "test": "node test/rewind.test.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1",
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    }
+  }
+}

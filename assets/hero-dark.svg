@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#0A0F1A"/>
+    </linearGradient>
+    <radialGradient id="glow-a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 110) rotate(22) scale(480 240)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#2563EB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 250) rotate(-18) scale(380 210)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#4F46E5" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="icon-grad" x1="0" y1="0" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="45%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="title-grad" x1="200" y1="100" x2="620" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <filter id="shadow-icon" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1D4ED8" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="frame-clip">
+      <rect x="0" y="0" width="1200" height="340" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="340" fill="url(#bg-dark)"/>
+    <rect width="1200" height="340" fill="url(#grid-dark)"/>
+    <rect width="1200" height="340" fill="url(#glow-a)"/>
+    <rect width="1200" height="340" fill="url(#glow-b)"/>
+
+    <!-- Subtle timeline ornament on right -->
+    <g opacity="0.55" transform="translate(830, 56)">
+      <rect x="0" y="0" width="314" height="228" rx="16" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="22" cy="22" r="4.5" fill="#475569"/>
+      <circle cx="38" cy="22" r="4.5" fill="#475569"/>
+      <circle cx="54" cy="22" r="4.5" fill="#475569"/>
+      <line x1="0" y1="42" x2="314" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+      <!-- Timeline spine -->
+      <line x1="40" y1="68" x2="40" y2="196" stroke="#334155" stroke-width="2" stroke-dasharray="4 4"/>
+      <circle cx="40" cy="76" r="7" fill="#3B82F6"/>
+      <circle cx="40" cy="76" r="13" fill="#3B82F6" fill-opacity="0.18"/>
+      <circle cx="40" cy="132" r="5" fill="#475569"/>
+      <circle cx="40" cy="184" r="5" fill="#334155"/>
+
+      <!-- Rewind arc -->
+      <path d="M58 182 C 88 164, 88 98, 60 80" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+      <path d="M64 87 L58 79 L68 78" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Turn rows -->
+      <rect x="96" y="60" width="194" height="32" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.5"/>
+      <text x="110" y="80" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Turn 1  ·  Checkpoint</text>
+
+      <rect x="96" y="116" width="194" height="32" rx="8" fill="#111827" stroke="#1E293B"/>
+      <text x="110" y="136" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" text-decoration="line-through">Turn 2  ·  3 files edited</text>
+
+      <rect x="96" y="168" width="194" height="32" rx="8" fill="#111827" stroke="#1E293B"/>
+      <text x="110" y="188" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" text-decoration="line-through">Turn 3  ·  shell script</text>
+    </g>
+
+    <!-- App Icon -->
+    <g transform="translate(76, 86)" filter="url(#shadow-icon)">
+      <rect width="74" height="74" rx="18" fill="url(#icon-grad)"/>
+      <rect x="0.75" y="0.75" width="72.5" height="72.5" rx="17.25" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5"/>
+      <path d="M30 39.5L20 29.5L30 19.5" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21.5 29.5H41.5C48.4 29.5 54 35.1 54 42C54 48.9 48.4 54.5 41.5 54.5H31.5" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Eyebrow pill -->
+    <rect x="176" y="84" width="234" height="26" rx="13" fill="#1E293B" fill-opacity="0.9" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <circle cx="192" cy="97" r="3.5" fill="#60A5FA"/>
+    <text x="204" y="101.5" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">DEEPSEEK HARNESS PLUGIN</text>
+
+    <!-- Main title -->
+    <text x="174" y="156" fill="url(#title-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="750" letter-spacing="-1.2">dsh-rewind</text>
+
+    <!-- Tagline -->
+    <text x="76" y="210" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="500">Antigravity-style message rewind &amp; workspace file rollback for DeepSeek Harness.</text>
+    <text x="76" y="240" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15">同步撤回对话上下文与工作区文件更改 · 支持非 Git 目录与一键恢复撤销</text>
+
+    <!-- Feature pills -->
+    <g transform="translate(76, 268)">
+      <rect x="0" y="0" width="166" height="32" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="83" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Native UI Slot &amp; Modal</text>
+
+      <rect x="178" y="0" width="168" height="32" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="262" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">3-Tier File Snapshots</text>
+
+      <rect x="358" y="0" width="144" height="32" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="430" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">Zero .git Pollution</text>
+
+      <rect x="514" y="0" width="128" height="32" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="578" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="500">1-Click Redo</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="19.25" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

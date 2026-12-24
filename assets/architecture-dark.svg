@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 310" width="1120" height="310" fill="none">
+  <defs>
+    <clipPath id="arch-clip-d">
+      <rect width="1120" height="310" rx="18"/>
+    </clipPath>
+    <marker id="arrow-d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1.5L8.5 5L1 8.5" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </marker>
+  </defs>
+
+  <g clip-path="url(#arch-clip-d)">
+    <rect width="1120" height="310" fill="#0B101B"/>
+
+    <!-- Column 1: Lifecycle Hooks -->
+    <g transform="translate(36, 36)">
+      <rect width="292" height="238" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="20" y="32" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">CORDIS HOST HOOKS</text>
+
+      <rect x="18" y="48" width="256" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="68" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">session/event (turn/start)</text>
+      <text x="32" y="85" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Async baseline snapshot (0ms TTFT)</text>
+
+      <rect x="18" y="106" width="256" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="126" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">tools/pre-execute</text>
+      <text x="32" y="143" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Race-free barrier before any tool/shell</text>
+
+      <rect x="18" y="164" width="256" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="184" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">fs/*-intent (prepend)</text>
+      <text x="32" y="201" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Captures .env, ignored &amp; external files</text>
+    </g>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="334" y1="155" x2="394" y2="155" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arrow-d)"/>
+
+    <!-- Column 2: 3-Tier Snapshot Engine -->
+    <g transform="translate(402, 36)">
+      <rect width="316" height="238" rx="14" fill="#111827" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="20" y="32" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">3-TIER PERSISTENT STORE</text>
+
+      <rect x="18" y="48" width="280" height="46" rx="9" fill="#172554" fill-opacity="0.45" stroke="#3B82F6" stroke-opacity="0.5"/>
+      <text x="32" y="68" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Tier 1 · Private Git Object Store</text>
+      <text x="32" y="85" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Temp index + alternate objects, .git untouched</text>
+
+      <rect x="18" y="106" width="280" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="126" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Tier 2 · External Shadow-Git</text>
+      <text x="32" y="143" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Non-Git folders, tracks bash/pwsh mutations</text>
+
+      <rect x="18" y="164" width="280" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="184" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Tier 3 · Content-Addressed CAS</text>
+      <text x="32" y="201" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">SHA-256 raw binary blobs + lineage index</text>
+    </g>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="724" y1="155" x2="784" y2="155" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arrow-d)"/>
+
+    <!-- Column 3: Atomic Rewind & Redo -->
+    <g transform="translate(792, 36)">
+      <rect width="292" height="238" rx="14" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="20" y="32" fill="#4ADE80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">REWIND &amp; 1-CLICK REDO</text>
+
+      <rect x="18" y="48" width="256" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="68" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">origin: 'rewind' fork</text>
+      <text x="32" y="85" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Replaces sidebar slot &amp; archives source</text>
+
+      <rect x="18" y="106" width="256" height="46" rx="9" fill="#0F172A" stroke="#334155"/>
+      <text x="32" y="126" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">git cat-file --batch</text>
+      <text x="32" y="143" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Targeted diff restore, CRLF &amp; binary safe</text>
+
+      <rect x="18" y="164" width="256" height="46" rx="9" fill="#14532D" fill-opacity="0.35" stroke="#22C55E" stroke-opacity="0.45"/>
+      <text x="32" y="184" fill="#DCFCE7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">Pre-Revert Safety Backup</text>
+      <text x="32" y="201" fill="#86EFAC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Durable restore journal powers instant Redo</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1118.5" height="308.5" rx="17.25" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

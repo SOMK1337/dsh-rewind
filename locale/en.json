@@ -1,0 +1,4 @@
+{
+  "title": "Message Rewind & File Rollback",
+  "description": "Adds an Antigravity-style undo button and confirmation modal to every user message, rewinding both conversation history and workspace file changes with one-click redo."
+}
